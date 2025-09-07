@@ -1,12 +1,13 @@
 # Iteration 1
 
 ## Goal
-* Project inception completed.
-* Activities can be created and shown with the number of joined users.
+* Build a KU-student-only platform
+* Allow signup, login, and profile management
+* Accessible online anytime
 ## Milestone
-* Activities list page functional.
-* Users can join activities and see updated join count.
+* Authentication: Signup/login with KU email + JWT
+* Profile: View/edit profile (name, faculty, contact)
 ## Acceptance Criteria
-* Runnable activities list app.
-* Each activity shows title, description, date, and join count.
-* Users can join activities, and join count updates accordingly.
+* Signup/login only with KU email
+* Profile edits update immediately with validation
+* Platform is online and usable from anywhere
