@@ -1,4 +1,4 @@
-#Iteration 1
+# Iteration 1
 
 # Goal
 * Project inception completed.
