@@ -11,3 +11,5 @@
 * Signup/login only with KU email
 * Profile edits update immediately with validation
 * Platform is online and usable from anywhere
+
+# Iteration 1 Retrospective[text](url)
