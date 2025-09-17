@@ -12,3 +12,5 @@ Iteration 2
 * Items can be posted with title, description, category, price, status, and photos
 * Catalog page loads items with pagination and shows skeleton loader when loading
 * Item detail page displays all information including single photo and owner profile
+
+### [Iteration 2 Retrospective](Iteration-2-Retrospective)
