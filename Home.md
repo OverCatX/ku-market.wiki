@@ -2,6 +2,9 @@
 
 ## Document list:
 * [Project Prososal (Including Iteration)](https://docs.google.com/document/d/1ru03PODukY19zcOFltEIxOqkUADrq5M9Qu2dCLPk46U/edit?usp=sharing)
+* [Installation Guide](https://github.com/OverCatX/ku-market/blob/develop/docs/INSTALLATION.md)
+* [User Guide](https://github.com/OverCatX/ku-market/blob/develop/docs/USER_GUIDE.md)
+* [API Documentation](https://github.com/OverCatX/ku-market/blob/develop/docs/API.md)
 
 ## Iteration Plan:
 * [Iteration 1](https://github.com/OverCatX/ku-market/wiki/Iteration-1)
