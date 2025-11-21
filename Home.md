@@ -5,6 +5,7 @@
 * [Installation Guide](https://github.com/OverCatX/ku-market/blob/develop/docs/INSTALLATION.md)
 * [User Guide](https://github.com/OverCatX/ku-market/blob/develop/docs/USER_GUIDE.md)
 * [API Documentation](https://github.com/OverCatX/ku-market/blob/develop/docs/API.md)
+* [Code Guidelines](https://github.com/OverCatX/ku-market/blob/develop/docs/CODE_GUIDELINES.md)
 
 ## Iteration Plan:
 * [Iteration 1](https://github.com/OverCatX/ku-market/wiki/Iteration-1)
