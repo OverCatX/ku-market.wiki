@@ -23,3 +23,6 @@
 * [Iteration 5](https://github.com/OverCatX/ku-market/wiki/Iteration-5)
 * [Iteration 5 Retrospective](https://github.com/OverCatX/ku-market/wiki/Iteration-5-Retrospective)
 * [Iteration 5 Presentation](https://www.youtube.com/watch?v=8egacM6d9iA)
+* [Iteration 6](https://github.com/OverCatX/ku-market/wiki/Iteration-6)
+* [Iteration 6 Retrospective](https://github.com/OverCatX/ku-market/wiki/Iteration-6-Retrospective)
+* [Iteration 6 Presentation]()
