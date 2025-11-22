@@ -27,3 +27,7 @@
 * [Iteration 6](https://github.com/OverCatX/ku-market/wiki/Iteration-6)
 * [Iteration 6 Retrospective](https://github.com/OverCatX/ku-market/wiki/Iteration-6-Retrospective)
 * [Iteration 6 Presentation]()
+
+### Slide & Presentation:
+* [Video for Software Demonstration](https://youtu.be/XjRBkHzYN_Q)
+* [Video for Software Development](https://youtu.be/X8EXkVC1yng?si=N65h119hqMfob6JY)
