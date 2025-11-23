@@ -6,9 +6,9 @@
 * [User Guide](https://github.com/OverCatX/ku-market/blob/develop/docs/USER_GUIDE.md)
 * [API Documentation](https://github.com/OverCatX/ku-market/blob/develop/docs/API.md)
 * [Code Guidelines](https://github.com/OverCatX/ku-market/blob/develop/docs/CODE_GUIDELINES.md)
-* [Jira](https://ku-market-a10291.atlassian.net/jira/software/projects/KM/list?atlOrigin=eyJpIjoiMDU1M2QyNTA2YjIyNDUwYTkyZGZjZWFkMWIwMmI1YWIiLCJwIjoiaiJ9)
 * [Use Case Diagram](https://github.com/OverCatX/ku-market/blob/develop/docs/images/Use-Case-Diagram.png)
 * [Database Schema Diagram](https://github.com/OverCatX/ku-market/blob/develop/docs/images/Database-Diagram.png)
+* [Jira](https://ku-market-a10291.atlassian.net/jira/software/projects/KM/list?atlOrigin=eyJpIjoiMDU1M2QyNTA2YjIyNDUwYTkyZGZjZWFkMWIwMmI1YWIiLCJwIjoiaiJ9)
 
 ## Iteration Plan:
 * [Iteration 1](https://github.com/OverCatX/ku-market/wiki/Iteration-1)
